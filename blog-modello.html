@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<!--
+  ============================================================
+  MODELLO PER UN NUOVO ARTICOLO DEL BLOG
+  ============================================================
+  Come aggiungere un nuovo articolo:
+
+  1) Fai una COPIA di questo file e rinominala, es. "blog-open-day.html"
+     (usa solo lettere minuscole, trattini al posto degli spazi, niente accenti).
+
+  2) In questo nuovo file, sostituisci i testi tra parentesi quadre:
+     [TITOLO], [CATEGORIA], [DATA], [SOMMARIO], [TESTO...].
+
+  3) Apri "blog.html" e AGGIUNGI una nuova scheda copiando il blocco
+     <article class="post-card"> ... </article> gia' presente, poi
+     aggiorna titolo, data, sommario e il link (href) al nuovo file.
+
+  4) Non serve toccare nient'altro: menu, colori e stile sono automatici.
+  ============================================================
+-->
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>[TITOLO] — Chi voglio essere?</title>
+  <meta name="description" content="[SOMMARIO breve dell'articolo per i motori di ricerca]">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <nav class="nav" aria-label="Menu principale">
+      <a href="index.html" class="brand">
+        <span class="brand__dot" aria-hidden="true"></span>
+        Chi voglio essere?
+      </a>
+      <button class="nav__toggle" aria-label="Apri il menu" aria-expanded="false" aria-controls="menu">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav__links" id="menu">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="percorso.html">Il percorso</a></li>
+        <li><a href="chi-sono.html">Chi sono</a></li>
+        <li><a href="blog.html" class="active">Blog</a></li>
+        <li><a href="contatti.html">Contatti</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <div class="article">
+          <span class="eyebrow">[CATEGORIA]</span>
+          <h1>[TITOLO DELL'ARTICOLO]</h1>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <article class="article">
+          <a href="blog.html" class="article__back">&larr; Torna al blog</a>
+
+          <div class="article__meta">
+            <span class="cat">[CATEGORIA]</span>
+            <span>[DATA, es. 1 settembre 2026] · di Maria Giusi Scrofana</span>
+          </div>
+
+          <div class="article__body">
+            <p>[Primo paragrafo: introduci l'argomento e cattura l'attenzione.]</p>
+
+            <h2>[Sottotitolo di una sezione]</h2>
+            <p>[Testo della sezione.]</p>
+
+            <ul>
+              <li>[Punto elenco 1]</li>
+              <li>[Punto elenco 2]</li>
+            </ul>
+
+            <h2>[Altro sottotitolo]</h2>
+            <p>[Testo conclusivo.]</p>
+
+            <p class="article__sign">A presto,<br>Maria Giusi Scrofana</p>
+          </div>
+
+          <div class="cta-band mt-2">
+            <h2>Vuoi approfondire il tuo percorso?</h2>
+            <p>Se stai scegliendo l'università e vuoi affrontare la decisione con più chiarezza,
+               scrivimi: troveremo insieme il punto da cui partire.</p>
+            <a href="contatti.html" class="btn btn--yellow">Contattami</a>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div class="footer__brand">
+          <span class="brand__dot" aria-hidden="true"></span>
+          Chi voglio essere?
+        </div>
+        <nav aria-label="Menu del piè di pagina">
+          <a href="index.html">Home</a> ·
+          <a href="percorso.html">Il percorso</a> ·
+          <a href="chi-sono.html">Chi sono</a> ·
+          <a href="blog.html">Blog</a> ·
+          <a href="contatti.html">Contatti</a>
+        </nav>
+        <div>
+          <a href="mailto:Marias1992@outlook.it">Marias1992@outlook.it</a>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        Percorso di orientamento universitario a cura della Prof.ssa Maria Giusi Scrofana — Torino
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
